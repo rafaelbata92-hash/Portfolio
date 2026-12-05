@@ -1,0 +1,380 @@
+body{
+    background-image: url(satoru-gojo-neon-3840x2160-22583.png);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    letter-spacing: 2px;
+    line-height: 1.5;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-align: left;
+    box-sizing: border-box;
+    
+}
+
+
+h1,h2,h3{
+    font-size: clamp(16px, 4vw, 32px);
+    animation-name:type;
+    animation-duration: 3s;
+    animation-iteration-count: 1;
+    transition: transform 0.3s ease-in-out;
+      text-align: center;
+}
+
+h1{
+  
+     background-color: #1e1e1e69; 
+     backdrop-filter: blur(16px) ;
+      border-radius: 16px; 
+      margin-left: 60px;
+       margin-right: 60px;
+}
+
+main{
+    flex: 1;
+}
+
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    justify-content: space-between;
+    gap: 24px;
+    margin: 40px;
+    padding: 16px;
+}
+
+.card{
+    border-radius: 700px;
+    background-color: #1e1e1e6b;
+    backdrop-filter: blur(16px);
+    height: 35rem;
+    border: 1px solid #fff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.card1{
+     border-radius: 24px;
+     background-color: #1e1e1e6b;
+     backdrop-filter: blur(16px);
+     height: auto;
+     border: 1px solid #fff;
+     display: flex;
+     flex-direction: column;
+     cursor: pointer;
+     margin:3%;
+     padding: 2%;
+}
+
+.card img{
+    border-radius: 700px;
+    width: 100%;
+    height: 100%;
+   
+   
+}
+.card2 img{
+ border-radius: 24px;
+    width: 95%;
+    height: 50%;
+    margin: 5px;
+    padding: 4px;
+  
+   
+   
+}
+
+.card1 ol li{
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+footer{
+    background-color: #1e1e1e62;
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    border: 1px solid #ffff;
+    left: 20%;
+    right: 20%;
+    bottom: 0%;
+    margin: 8px;
+    padding: 4px;
+     text-align: center;
+}
+header{
+    background-color: #1e1e1e62;
+    backdrop-filter: blur(16px);
+    border-radius: 24px;
+    border: 1px solid #ffff;
+    z-index: 100;
+    position: sticky;
+   
+    top: 0%;
+    padding: 8px;
+    margin: 16px;
+    display: flex;
+    justify-content: center;
+
+  
+}
+
+header p{
+    text-align: left;
+}
+
+li,a,button{
+    font-size: 10px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+}
+
+
+
+.lo{
+    color: #fff;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.nav{
+   list-style: none;
+
+}
+
+.nav li{
+    display: inline-block;
+    padding: 0px 20px;
+}
+
+.nav li a:hover{
+    color: rgba(0, 0, 255, 0.856);
+    outline: none;
+    border-bottom: 1px solid #fff;
+    text-decoration: underline;
+    transition: 0.3s ease-in-out steps(5);
+}
+
+button{
+    border: none;
+    background-color: green;
+    border-radius: 16px;
+    cursor: pointer;
+    padding: 16px 24px;
+    
+  
+}
+
+#btn{
+   
+    background-color:green;
+    border-radius: 16px;
+    cursor: pointer;
+    padding: 16px ;
+    margin: 16px;
+    width: 30%;
+ left: 50%;
+ text-decoration: none;
+ transition: 0.3s ease-in-out;
+}
+
+#btn:hover{
+    transform:scale(1.1) ;
+background-color: greenyellow;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+a{
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+
+}
+
+a:hover{
+    color: black;
+}
+
+.card2{
+    border-radius: 24px;
+    background-color: #1e1e1e6b;
+    backdrop-filter: blur(16px);
+    height: 30rem;
+    border: 1px solid #fff;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    margin: 16px;
+    padding: 8px;
+    border-radius:24px ;
+}
+
+
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 32px;
+    justify-content: space-between;
+    margin: 40px;
+    padding: 24px;
+}
+.box{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    justify-self: center;
+    position: absolute;
+    top: 19%;
+    left: 25%;
+    transition: 0.3s ease-in-out;
+    transform: translate(-50%x, -50%y);
+    background-color:#1e1e1e62;
+padding: 32px;
+border-radius: 24px;
+width: 50%;
+height: 50%;
+max-width: 1500px;
+gap:24px;
+backdrop-filter: blur(16px);
+
+}
+
+.box2{
+    position: relative;
+    width: 460px;
+   
+   
+}
+
+fieldset{
+border-radius: 24px;
+    
+
+}
+
+.input{
+    background: none;
+    border: none;
+    border-bottom: 1px solid #fff;
+    outline: none;
+    color: #fff;
+font-size: 14px;
+width: 100%;
+}
+
+.Submit{
+    padding: 16px;
+    border: none;
+    background-image: linear-gradient(to left,#1a1a1a,#fff);
+    border-radius: 16px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+
+}
+
+.Submit:hover{
+    color: #FFf;
+    background-color: #0a0a0a0a;
+    transition: 0.3s all ease-in-out;
+}
+
+legend{
+    border: 3px solid dodgerblue;
+    padding: 10px ;
+    text-align: center; 
+    border-radius: 16px;  
+    
+}
+
+@media screen and (max-width:726px) {
+
+    .content{
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-content: space-between;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        align-self: center;
+        place-content: center;
+    }
+
+    .container{
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-content: space-between;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        align-self: center;
+        place-content: center;
+    }
+
+  .nav  li{
+        font-size: 5px;
+    }
+
+    li a {
+        font-size: 8px;
+        padding: 3px;
+        margin: 2px;
+        gap: 12px;
+        justify-content: flex-start;
+    }
+
+    .card1{
+        height: auto;
+    }
+    .box{
+       
+        padding:24%;
+        width: auto;
+        height: 12%;
+     
+    }
+
+    .input{
+        padding: auto;
+        margin: auto;
+        width: auto;
+        height: auto;
+     
+    }
+
+  
+
+    .box2{
+        height: auto;
+        width: auto;
+        padding: 16px;
+    }
+    #eu{
+        transform: translateY(160%);
+    }
+    
+    
+}
